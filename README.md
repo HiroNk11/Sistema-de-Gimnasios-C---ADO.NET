@@ -1,5 +1,7 @@
 # Body Sport Gym
 
+[English](README.en.md) · [Español](README.md)
+
 Sistema de gestión de gimnasios en C#, Windows Forms y ADO.NET, con SQL Server. Incluye gestión de socios, profesores, actividades, planificación de sesiones, membresías, pagos, reservas, lista de espera y asistencia.
 
 Incluye calendario semanal con participantes por sesión, indicadores en Inicio y acceso a saldos pendientes. Ver [guía de monitoreo](GUIA_MONITOREO.md).
@@ -102,4 +104,3 @@ Consultar [auditoría de seguridad](AUDITORIA-SEGURIDAD.md),
 [privacidad e historial](AUDITORIA-PRIVACIDAD.md), [reporte privado](SECURITY.md) y el
 [manual editable sin datos de instalación](docs/ManualUsuario.md). La aplicación también
 incluye su PDF actualizado. Las conexiones SQL remotas exigen un certificado válido.
-
