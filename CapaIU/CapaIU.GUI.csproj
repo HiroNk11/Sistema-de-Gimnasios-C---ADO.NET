@@ -353,4 +353,4 @@
     <Compile Include="Negocio\FrmCalendarioSemanal.cs" />
     <Compile Include="Negocio\FrmSaldosPendientes.cs" />
   </ItemGroup>
-<ItemGroup><PackageReference Include="System.Text.Json" Version="10.0.14" /><PackageReference Include="iTextSharp" Version="5.5.13.6" /><PackageReference Include="BouncyCastle.Cryptography" Version="2.7.0" /></ItemGroup></Project>
+<ItemGroup><PackageReference Include="System.Text.Json" Version="10.0.16" /><PackageReference Include="iTextSharp" Version="5.5.13.6" /><PackageReference Include="BouncyCastle.Cryptography" Version="2.7.0" /></ItemGroup></Project>
